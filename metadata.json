@@ -1,0 +1,6 @@
+{
+  "name": "NirmanGyan - Modern Construction Hub",
+  "description": "कंस्ट्रक्शन और सिविल इंजीनियरिंग की नवीनतम तकनीकें, सामग्री ज्ञान, दर और मटेरियल कैलकुलेटर, वास्तु व सुरक्षा नियम, और AI निर्माण सलाहकार। Complete & latest construction knowledge hub with materials, stage guides, smart calculators, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
